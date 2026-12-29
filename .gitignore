@@ -1,0 +1,7 @@
+home-*/
+*.so
+*.log
+phoenixd
+phoenix-cli
+invoice*.json
+*.png
